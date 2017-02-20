@@ -6,4 +6,4 @@ Production ownCloud - http://chs.dgicloud.com/owncloud/
 
 Quarantine ownCloud - http://chs.dgicloud.com:60080/owncloud/
 
-Archive - 
+Archive - [access using ssh]
