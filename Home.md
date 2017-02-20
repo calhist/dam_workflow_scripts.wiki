@@ -1,5 +1,3 @@
-# Quick Links
-
 Production Islandora - http://chs.dgicloud.com/islandora/
 
 Production ownCloud - http://chs.dgicloud.com/owncloud/
