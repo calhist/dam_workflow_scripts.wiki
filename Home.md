@@ -11,3 +11,5 @@ ArchiveSpace - http://californiahistoricalsociety.libraryhost.com:8080
 DGI Support - http://support.discoverygarden.ca/support/login
 
 Komodo Support - https://komodocloud.crmvertex.com/
+
+BagIt Spec - https://github.com/jkunze/bagitspec
