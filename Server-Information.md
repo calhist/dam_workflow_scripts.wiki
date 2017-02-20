@@ -1,4 +1,4 @@
-## Service
+## Application
 
 Nickname   | Server Name | Data Center     | URL
 -----------|-------------|-----------------|----
