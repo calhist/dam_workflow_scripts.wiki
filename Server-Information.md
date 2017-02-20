@@ -1,11 +1,11 @@
 ## Service
 
-Nickname   | Server Name | URL                                     | Data Center | Location 
------------|-------------|-----------------------------------------|-------------|---------
-production | CHS-ISL001  | http://chs.dgicloud.com/islandora/      | 1           | Denver
-           |             | http://chs.dgicloud.com/owncloud/       |             | 
-staging    | CHS-ISL002  | http://chs.dgicloud.com:60080/owncloud/ | 1           | Denver
-archive    | CHS-ISL003  |                                         | 2           | Santa Clara
+Nickname   | Server Name | Data Center     | URL
+-----------|-------------|-----------------|----
+production | CHS-ISL001  | 1 (Denver)      | http://chs.dgicloud.com/islandora/
+           |             |                 | http://chs.dgicloud.com/owncloud/
+staging    | CHS-ISL002  | 1 (Denver)      | http://chs.dgicloud.com:60080/owncloud/
+archive    | CHS-ISL003  | 2 (Santa Clara) | N/A
 
 ## Storage
 
