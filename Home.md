@@ -13,3 +13,5 @@ DGI Support - http://support.discoverygarden.ca/support/login
 Komodo Support - https://komodocloud.crmvertex.com/
 
 BagIt Spec - https://github.com/jkunze/bagitspec
+
+FITS - https://github.com/harvard-lts/fits/tree/master
