@@ -3,7 +3,7 @@
 Nickname   | Server Name | Data Center     | URL
 -----------|-------------|-----------------|----
 production | CHS-ISL001  | 1 (Denver)      | http://chs.dgicloud.com/islandora/
-           |             |                 | http://chs.dgicloud.com/owncloud/
+production | CHS-ISL001  | 1 (Denver)      | http://chs.dgicloud.com/owncloud/
 quarantine | CHS-ISL002  | 1 (Denver)      | http://chs.dgicloud.com:60080/owncloud/
 archive    | CHS-ISL003  | 2 (Santa Clara) | N/A
 
