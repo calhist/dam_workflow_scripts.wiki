@@ -21,4 +21,4 @@ Nickname   | Server Name | Public Address | Private Address | Port  | Username
 -----------|-------------|----------------|-----------------|-------|---------
 production | CHS-ISL001  | 69.164.147.253 | 10.200.250.31   | 60222 | chsadmin
 quarantine | CHS-ISL002  | 69.164.147.253 | 10.200.250.32   | 60322 | chsadmin
-archive    | CHS-ISL003  | 74.115.17.33   | 10.202.250.31   | 60222 | chsadmin
+archive    | CHS-ISL003  | 173.247.82.244 | 10.204.250.31   | 60222 | chsadmin
