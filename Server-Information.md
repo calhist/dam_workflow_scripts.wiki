@@ -5,15 +5,15 @@ Nickname   | Server Name | Data Center     | URL
 production | CHS-ISL001  | 1 (Denver)      | http://chs.dgicloud.com/islandora/
 production | CHS-ISL001  | 1 (Denver)      | http://chs.dgicloud.com/owncloud/
 quarantine | CHS-ISL002  | 1 (Denver)      | http://chs.dgicloud.com:60080/owncloud/
-archive    | CHS-ISL003  | 2 (Santa Clara) | N/A
+archive    | CHS-ISL003  | 2 (Chicago) | N/A
 
 ## Storage
 
 Nickname   | Server Name | Size | Used (2/2017) | Path
 -----------|-------------|------|---------------|-----
-production | CHS-ISL001  | 189G | 84G (47%)     | /
-quarantine | CHS-ISL002  | 245G | 24G (11%)     | /data
-archive    | CHS-ISL003  | 1.8T | 72M (1%)      | /data
+production | CHS-ISL001  | 189G | 178G (100%)   | /
+quarantine | CHS-ISL002  | 245G | 103G (44%)    | /data
+archive    | CHS-ISL003  | 1.8T | 42G  (5%)     | /data
 
 ## Network
 
