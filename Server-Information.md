@@ -9,11 +9,11 @@ archive    | CHS-ISL003  | 2 (Chicago) | N/A
 
 ## Storage
 
-Nickname   | Server Name | Size | Used (2/2017) | Path
+Nickname   | Server Name | Size | Used (8/2017) | Path
 -----------|-------------|------|---------------|-----
-production | CHS-ISL001  | 189G | 120G (67%)    | /
-quarantine | CHS-ISL002  | 245G | 103G (44%)    | /data
-archive    | CHS-ISL003  | 1.8T | 42G  (5%)     | /data
+production | CHS-ISL001  | 189G | 137G (77%)    | /
+quarantine | CHS-ISL002  | 245G | 96G (42%)     | /data
+archive    | CHS-ISL003  | 1.0T | 51G  (6%)     | /data
 
 ## Network
 
