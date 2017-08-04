@@ -13,7 +13,7 @@ Nickname   | Server Name | Size | Used (as of 8/4/2017) | Path
 -----------|-------------|------|-----------------------|-----
 production | CHS-ISL001  | 189G | 111G (62%)            | /
 quarantine | CHS-ISL002  | 245G | 96G (42%)             | /data
-archive    | CHS-ISL003  | 1.0T | 51G  (6%)             | /data
+archive    | CHS-ISL003  | 1.0T | 66G  (7%)             | /data
 
 ## Network
 
