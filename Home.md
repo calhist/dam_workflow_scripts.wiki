@@ -1,16 +1,14 @@
 Production Islandora - http://chs.dgicloud.com/islandora/
 
-Production ownCloud - http://chs.dgicloud.com/owncloud/
+S3 Input Bucket (staging) - https://s3.console.aws.amazon.com/s3/buckets/704869648062-input/?region=us-west-2
 
-Quarantine ownCloud - http://chs.dgicloud.com:60080/owncloud/
+S3 Output Bucket (staging) - https://s3.console.aws.amazon.com/s3/buckets/704869648062-output/?region=us-west-2
 
-Archive Server - [access using ssh]
+S3 Archive Bucket - https://s3.console.aws.amazon.com/s3/buckets/704869648062-archive/?region=us-west-2
 
 ArchiveSpace - http://californiahistoricalsociety.libraryhost.com:8080
 
 DGI Support - http://support.discoverygarden.ca/support/login
-
-Komodo Support - https://komodocloud.crmvertex.com/
 
 BagIt Spec - https://github.com/jkunze/bagitspec
 
